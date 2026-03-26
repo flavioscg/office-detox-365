@@ -1,0 +1,28 @@
+<!-- configuration-OfficeM365.xml
+     Microsoft 365 Apps for business (O365BusinessRetail) - 64 bit
+     Lingue: it-it (primaria), en-us (fallback)
+     Rimuove automaticamente versioni MSI legacy di Office/Visio/Project
+     Installazione silenziosa, accettazione EULA, aggiornamenti attivi
+-->
+<Configuration>
+  <Add OfficeClientEdition="64" Channel="Current">
+    <Product ID="O365BusinessRetail">
+      <Language ID="it-it"/>
+      <Language ID="en-us"/>
+    </Product>
+  </Add>
+
+  <!-- Rimozione automatica di Office MSI legacy (consigliato) -->
+  <RemoveMSI All="True" />
+
+  <!-- Installazione silenziosa -->
+  <Display Level="None" AcceptEULA="TRUE" />
+
+  <!-- Aggiornamenti (puoi cambiare Channel più avanti se serve) -->
+  <Updates Enabled="TRUE" />
+
+  <!-- Proprietà consigliate -->
+  <Property Name="FORCEAPPSHUTDOWN" Value="TRUE" />
+  <Property Name="AUTOACTIVATE" Value="1" />
+  <Property Name="SharedComputerLicensing" Value="0" />
+</Configuration>
